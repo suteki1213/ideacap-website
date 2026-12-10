@@ -39,6 +39,7 @@
     "Photo capture: file what a whiteboard, flyer or bill shows",
     "Lists, created and filled by voice",
     "Markdown notes on items",
+    "Four ways to add: speak, type, photo, or import a CSV file",
     "Export and import as CSV",
     "No account; data stored on the iPhone"
   ]
@@ -57,6 +58,10 @@
      "acceptedAnswer": {"@type": "Answer", "text": "Partly. Recording and transcription happen on the iPhone, after a one-time download of the speech model (626 MB). Filing a thought uses Claude or ChatGPT, which needs a connection. Without one, the capture is kept and filed when you are back online."}},
     {"@type": "Question", "name": "Do I need an account to use Ideacap?",
      "acceptedAnswer": {"@type": "Answer", "text": "No Ideacap account is needed. To file thoughts, Ideacap uses your own Claude API key from Anthropic, or an OpenAI API key for ChatGPT. Without a key, captures are kept and wait in Inbox until you add one."}},
+    {"@type": "Question", "name": "Can I add tasks from a photo?",
+     "acceptedAnswer": {"@type": "Answer", "text": "Yes. Pick a photo of a whiteboard, a flyer, a bill or a handwritten note, add a note if you like, and Ideacap files what it shows as to-dos, appointments or ideas."}},
+    {"@type": "Question", "name": "Can I import my tasks from a spreadsheet or another app?",
+     "acceptedAnswer": {"@type": "Answer", "text": "Yes, from a CSV file. In Settings, Data, choose Import from CSV. The file needs a list column and a title column, in any order; other columns such as type, details, start and deadline are optional, and rows without a type become to-dos. A CSV exported from another app usually needs its columns renamed first. Importing only adds what isn't there yet; nothing is replaced or deleted."}},
     {"@type": "Question", "name": "Where is my data stored?",
      "acceptedAnswer": {"@type": "Answer", "text": "On your iPhone. Ideacap has no server and does not sync to iCloud. The text or photo of a capture is sent to Anthropic or OpenAI, with your own key, only to file it."}}
   ]
@@ -79,13 +84,21 @@
   <section class="hero">
     <img src="/icon-512.png" alt="Ideacap app icon: a white microphone with a check mark on a teal background">
     <h1>Say it once. It's filed.</h1>
-    <p class="lead">Ideacap is an iPhone app that captures a thought by voice in one tap and turns it into a to-do, a calendar event or an idea, in the right list.</p>
+    <p class="lead">Ideacap is an iPhone app that captures a thought by voice in one tap and turns it into a to-do, a calendar event or an idea, in the right list. You can also type it, snap a photo, or import a spreadsheet.</p>
     <span class="badge">Coming soon to the App Store</span>
     <p class="note">For iPhone, iOS 26 or later.</p>
     <figure class="shot">
       <img src="/images/A-say-it-once.png" width="1920" height="1080" alt="Ideacap on iPhone: one spoken sentence, &quot;Parent-teacher meeting Thursday at 6. Renew the car insurance before the 15th. Oh, and we're out of milk and diapers. Maybe start a vegetable patch this spring,&quot; filed as four items: a calendar appointment at 6 PM, two to-dos in the Car and Groceries lists, and an idea in Home and garden.">
     </figure>
   </section>
+
+  <h2>Four ways to add</h2>
+  <div class="steps ways">
+    <div><b>&#127908; Speak</b>Hold the mic, or use the Action Button, the Lock Screen control or Siri. Say it the way you'd say it to a friend.</div>
+    <div><b>&#9000;&#65039; Type</b>Write <q>dentist Tuesday at 3</q> or <q>buy milk</q>. It's filed the same way as speech.</div>
+    <div><b>&#128247; Photo</b>Pick a photo of a whiteboard, flyer, bill or handwritten note, add a note if you like, and Ideacap files what it shows.</div>
+    <div><b>&#128196; Import a CSV</b>Bring lists and items in from a spreadsheet: Settings, Data, Import from CSV. It only adds; nothing is replaced.</div>
+  </div>
 
   <h2>How it works</h2>
   <div class="steps">
@@ -116,7 +129,7 @@
     <li><b>Photo capture</b> for whiteboards, flyers, bills and notes.</li>
     <li><b>Lists</b> you can create and fill by voice, with pin, archive and rename.</li>
     <li><b>Notes in Markdown</b>, with bold, lists and checklists.</li>
-    <li><b>Export and import as CSV</b>, so your data is never locked in.</li>
+    <li><b>Import from a spreadsheet</b>: any CSV with list and title columns. <b>Export to CSV</b> too, so your data is never locked in.</li>
     <li><b>Private by design</b>: no account, no Ideacap server, data stored on your iPhone.</li>
     <li>Works on every iPhone with iOS 26, including two columns on the foldable iPhone Duo.</li>
   </ul>
@@ -161,6 +174,16 @@
   <details>
     <summary>Where is my data stored?</summary>
     <p>On your iPhone. Ideacap has no server and does not sync to iCloud. The text or photo of a capture is sent to Anthropic or OpenAI, with your own key, only to file it. See the <a href="/privacy/">privacy policy</a>.</p>
+  </details>
+
+  <details>
+    <summary>Can I add tasks from a photo?</summary>
+    <p>Yes. Pick a photo of a whiteboard, a flyer, a bill or a handwritten note, add a note if you like, and Ideacap files what it shows as to-dos, appointments or ideas. The photo is removed from the app after 30 days.</p>
+  </details>
+
+  <details>
+    <summary>Can I import my tasks from a spreadsheet or another app?</summary>
+    <p>Yes, from a CSV file. In Settings, Data, choose Import from CSV. The file needs a <b>list</b> column and a <b>title</b> column, in any order. Other columns, such as <b>type</b> (todo, appointment, idea or note), <b>details</b>, <b>start</b> and <b>deadline</b>, are optional, and rows without a type become to-dos. A CSV exported from another app usually needs its columns renamed first. Importing only adds what isn't there yet; nothing is replaced or deleted.</p>
   </details>
 
   <details>
