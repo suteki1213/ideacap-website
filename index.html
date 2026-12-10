@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ideacap: capture a thought by voice on iPhone, filed as a to-do, event or idea</title>
+<meta name="description" content="Ideacap is an iPhone app for quick capture. Say, type or photograph a thought in one tap, and AI files it as a to-do, a calendar event or an idea, in the right list.">
+<link rel="canonical" href="https://ideacap.app/">
+<link rel="icon" href="/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="stylesheet" href="/styles.css">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Ideacap: quick capture for iPhone">
+<meta property="og:description" content="Say a thought in one tap. Ideacap files it as a to-do, a calendar event or an idea.">
+<meta property="og:url" content="https://ideacap.app/">
+<meta property="og:image" content="https://ideacap.app/images/D-icon-wordmark.png">
+<meta property="og:image:width" content="1920">
+<meta property="og:image:height" content="1080">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="og:image:alt" content="Ideacap: say it once, it lands in the right place.">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "Ideacap",
+  "alternateName": "Ideacap: voice quick capture",
+  "url": "https://ideacap.app/",
+  "image": "https://ideacap.app/icon-512.png",
+  "screenshot": ["https://ideacap.app/images/A-say-it-once.png", "https://ideacap.app/images/C-minimal-text.png"],
+  "applicationCategory": "ProductivityApplication",
+  "operatingSystem": "iOS 26 or later",
+  "description": "Ideacap is an iPhone app for quick capture. Say, type or photograph a thought in one tap, and AI (Claude or ChatGPT) files it as a to-do, a calendar event or an idea, in the right list. Voice is transcribed on the iPhone, and data stays on the device.",
+  "featureList": [
+    "One-tap voice capture from the app, Lock Screen, Control Center, Siri, Shortcuts and the Action Button",
+    "On-device speech transcription with Whisper",
+    "AI filing into to-dos, calendar events and ideas, using Claude or ChatGPT",
+    "Adds appointments to iCloud, Google or Outlook calendars set up on the iPhone",
+    "Reminders as local notifications",
+    "Photo capture: file what a whiteboard, flyer or bill shows",
+    "Lists, created and filled by voice",
+    "Markdown notes on items",
+    "Export and import as CSV",
+    "No account; data stored on the iPhone"
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {"@type": "Question", "name": "What is the fastest way to capture ideas on iPhone?",
+     "acceptedAnswer": {"@type": "Answer", "text": "Use one-tap voice capture. With Ideacap you press the Action Button, a Lock Screen or Control Center control, or ask Siri, then say the thought. Ideacap transcribes it and files it as a to-do, a calendar event or an idea, so you don't have to open an app, pick a list or type a date."}},
+    {"@type": "Question", "name": "Is there an app that turns voice notes into to-dos and calendar events?",
+     "acceptedAnswer": {"@type": "Answer", "text": "Yes. Ideacap turns a spoken sentence such as \"Dentist Tuesday at 3\" into a calendar event, and \"Buy milk\" into a to-do. It adds appointments to the calendar you choose, including iCloud, Google or Outlook calendars set up on the iPhone."}},
+    {"@type": "Question", "name": "Does Ideacap work offline?",
+     "acceptedAnswer": {"@type": "Answer", "text": "Partly. Recording and transcription happen on the iPhone, after a one-time download of the speech model (626 MB). Filing a thought uses Claude or ChatGPT, which needs a connection. Without one, the capture is kept and filed when you are back online."}},
+    {"@type": "Question", "name": "Do I need an account to use Ideacap?",
+     "acceptedAnswer": {"@type": "Answer", "text": "No Ideacap account is needed. To file thoughts, Ideacap uses your own Claude API key from Anthropic, or an OpenAI API key for ChatGPT. Without a key, captures are kept and wait in Inbox until you add one."}},
+    {"@type": "Question", "name": "Where is my data stored?",
+     "acceptedAnswer": {"@type": "Answer", "text": "On your iPhone. Ideacap has no server and does not sync to iCloud. The text or photo of a capture is sent to Anthropic or OpenAI, with your own key, only to file it."}}
+  ]
+}
+</script>
+</head>
+<body>
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="/"><img src="/favicon.png" alt="">Ideacap</a>
+    <nav class="site">
+      <a href="/compare/">Compare</a>
+      <a href="/support/">Support</a>
+      <a href="/privacy/">Privacy</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="hero">
+    <img src="/icon-512.png" alt="Ideacap app icon: a white microphone with a check mark on a teal background">
+    <h1>Say it once. It's filed.</h1>
+    <p class="lead">Ideacap is an iPhone app that captures a thought by voice in one tap and turns it into a to-do, a calendar event or an idea, in the right list.</p>
+    <span class="badge">Coming soon to the App Store</span>
+    <p class="note">For iPhone, iOS 26 or later.</p>
+    <figure class="shot">
+      <img src="/images/A-say-it-once.png" width="1920" height="1080" alt="Ideacap on iPhone: one spoken sentence, &quot;Parent-teacher meeting Thursday at 6. Renew the car insurance before the 15th. Oh, and we're out of milk and diapers. Maybe start a vegetable patch this spring,&quot; filed as four items: a calendar appointment at 6 PM, two to-dos in the Car and Groceries lists, and an idea in Home and garden.">
+    </figure>
+  </section>
+
+  <h2>How it works</h2>
+  <div class="steps">
+    <div><b>1. Capture</b>Press the Action Button, the Lock Screen control or the mic, and say the thought. You can also type it or pick a photo.</div>
+    <div><b>2. Transcribe</b>Your voice is turned into text on the iPhone, with live text while you speak.</div>
+    <div><b>3. File</b>Claude or ChatGPT reads it and files it as a to-do, an appointment or an idea, with the date, time and list.</div>
+  </div>
+
+  <figure class="shot">
+    <img src="/images/C-minimal-text.png" width="1920" height="1080" loading="lazy" alt="Everyday thoughts such as &quot;Pick up Emma from swim at 4:30&quot;, &quot;Plumber coming Tuesday morning&quot; and &quot;Book flights home for Christmas&quot; around an iPhone where Ideacap has sorted a spoken note into an appointment, to-dos and an idea.">
+    <figcaption>Loose thoughts in, sorted items out.</figcaption>
+  </figure>
+
+  <h3>What you say, and what Ideacap does</h3>
+  <div class="example"><q>Dentist Tuesday at 3</q> → an appointment on Tuesday at 3 PM, in your calendar, with a reminder.</div>
+  <div class="example"><q>Buy milk and eggs</q> → a to-do in your list.</div>
+  <div class="example"><q>Idea: a podcast about old maps</q> → an idea, kept for later.</div>
+  <div class="example"><q>Add tiles to the renovation list</q> → a to-do in "Renovation", created if the list doesn't exist yet.</div>
+  <div class="example">A photo of a whiteboard, a flyer or a bill → what it shows, filed the same way.</div>
+
+  <h2>Features</h2>
+  <ul class="features">
+    <li><b>One-tap capture</b> from the app, the Lock Screen, Control Center, Siri, Shortcuts and the Action Button.</li>
+    <li><b>On-device transcription</b> with Whisper, plus live text in English or Chinese while you speak.</li>
+    <li><b>AI filing</b> with Claude (Sonnet 5.5 by default) or a ChatGPT model, using your own API key.</li>
+    <li><b>Calendar</b>: appointments go to the calendar you choose: iCloud, Google or Outlook, as set up on your iPhone.</li>
+    <li><b>Reminders</b> as notifications, even when the app is closed.</li>
+    <li><b>Photo capture</b> for whiteboards, flyers, bills and notes.</li>
+    <li><b>Lists</b> you can create and fill by voice, with pin, archive and rename.</li>
+    <li><b>Notes in Markdown</b>, with bold, lists and checklists.</li>
+    <li><b>Export and import as CSV</b>, so your data is never locked in.</li>
+    <li><b>Private by design</b>: no account, no Ideacap server, data stored on your iPhone.</li>
+    <li>Works on every iPhone with iOS 26, including two columns on the foldable iPhone Duo.</li>
+  </ul>
+
+  <h2>Questions</h2>
+
+  <details open>
+    <summary>What is the fastest way to capture ideas on iPhone?</summary>
+    <p>One-tap voice capture. With Ideacap you press the Action Button, a Lock Screen or Control Center control, or ask Siri, then say the thought. Ideacap transcribes it and files it as a to-do, a calendar event or an idea, so you don't have to open an app, pick a list or type a date.</p>
+  </details>
+
+  <details>
+    <summary>Is there an app that turns voice notes into to-dos and calendar events?</summary>
+    <p>Yes. Ideacap turns a spoken sentence such as "Dentist Tuesday at 3" into a calendar event, and "Buy milk" into a to-do. Appointments go to the calendar you choose, including iCloud, Google or Outlook calendars set up on the iPhone.</p>
+  </details>
+
+  <details>
+    <summary>Does Ideacap work offline?</summary>
+    <p>Partly. Recording and transcription happen on the iPhone, after a one-time download of the speech model (626 MB). Filing a thought uses Claude or ChatGPT, which needs a connection. Without one, the capture is kept and filed when you are back online.</p>
+  </details>
+
+  <details>
+    <summary>Do I need an account?</summary>
+    <p>No Ideacap account is needed. To file thoughts, Ideacap uses your own Claude API key from Anthropic, or an OpenAI API key for ChatGPT. Without a key, captures are kept and wait in Inbox until you add one.</p>
+  </details>
+
+  <details>
+    <summary>What does the AI cost?</summary>
+    <p>Anthropic or OpenAI bills your own API account for each capture you file. A short thought uses very little, but check their current prices. Ideacap adds no extra charge for this.</p>
+  </details>
+
+  <details>
+    <summary>Does it work with Google Calendar or Outlook?</summary>
+    <p>Yes, through iOS. Add your Google or Outlook account in the iPhone's Settings, then choose that calendar in Ideacap.</p>
+  </details>
+
+  <details>
+    <summary>Can I capture without unlocking my iPhone?</summary>
+    <p>Yes. Add the Ideacap control to the Lock Screen or Control Center, or set the Action Button to "Capture a thought". You can also ask Siri.</p>
+  </details>
+
+  <details>
+    <summary>Where is my data stored?</summary>
+    <p>On your iPhone. Ideacap has no server and does not sync to iCloud. The text or photo of a capture is sent to Anthropic or OpenAI, with your own key, only to file it. See the <a href="/privacy/">privacy policy</a>.</p>
+  </details>
+
+  <details>
+    <summary>Can I get my data out?</summary>
+    <p>Yes. Settings has Export to CSV, which saves every list and item, and Import from CSV to bring them back.</p>
+  </details>
+
+  <details>
+    <summary>Which languages does it understand?</summary>
+    <p>The live text while you speak is in English or Chinese, chosen in Settings. Claude and ChatGPT read the transcript and file it.</p>
+  </details>
+
+  <p style="margin-top:28px">Choosing between capture apps? See <a href="/compare/">Ideacap compared with Apple Notes, Drafts and Todoist</a>.</p>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <a href="/compare/">Compare</a><a href="/support/">Support</a><a href="/privacy/">Privacy</a>
+    <p>© 2026 Ideacap.</p>
+  </div>
+</footer>
+</body>
+</html>
